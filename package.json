@@ -1,0 +1,15 @@
+{
+  "name": "festiva-planner-ai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "backend": "cd Backend && npm install && npm start",
+    "frontend": "cd FrontEnd && npm install && npm run dev",
+    "dashboard": "powershell -ExecutionPolicy Bypass -File .\\run-dashboard.ps1",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

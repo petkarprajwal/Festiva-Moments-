@@ -1,0 +1,13 @@
+flask
+flask-cors
+pandas
+numpy
+scikit-learn
+joblib
+sentence-transformers
+faiss-cpu
+google-generativeai
+python-dotenv
+fastapi
+uvicorn
+pydantic
